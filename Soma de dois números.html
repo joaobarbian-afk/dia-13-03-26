@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Soma de 2 numeros</h1>
+
+    <input type="number" placeholder="1º numero" id="N1">
+    <input type="number" placeholder="2º numero" id="N2">
+    <button onclick="somar()" id="botao">click</button>
+    <p id="resultado">__________</p>
+
+    <script>    
+
+        function somar() {
+            let n1 = Number(document.getElementById("N1").value);
+            let n2 = Number(document.getElementById("N2").value);
+
+
+            let valor = n1 + n2;
+
+            document.getElementById("resultado").textContent = valor;
+        }
+
+
+    </script>
+</body>
+
+</html>
